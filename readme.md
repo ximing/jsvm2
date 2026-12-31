@@ -1,7 +1,17 @@
+# JSVM2
+
 ![build workflow](https://github.com/ximing/jsvm2/actions/workflows/build.yml/badge.svg)
 [![Coverage Status](https://coveralls.io/repos/github/ximing/jsvm2/badge.svg?branch=master)](https://coveralls.io/github/ximing/jsvm2?branch=master)
 ![NPM](https://img.shields.io/npm/l/jsvm2?style=flat-square)
 ![npm bundle size](https://img.shields.io/bundlephobia/min/jsvm2?style=flat-square)
+
+用 TypeScript 实现的 JavaScript 解释器。可以从函数和闭包入手，看看解释器如何找到一个变量所属的作用域。
+
+**[打开交互示例](https://ximing.github.io/jsvm2/playground)** · [项目文档](https://ximing.github.io/jsvm2/) · [实现笔记](https://ximing.ren/works/jsvm2/)
+
+选「函数和闭包」并运行。第一个计数器从 0 开始，读到 1 和 2。第二个从 10 开始，读到 11 和 12。切回第一个，下一次读到的还是 3。再改其中一个初始值试试。
+
+网页使用[简化的浏览器实现](docs/src/utils/jsvm2-browser.ts)，请只运行自己信任的代码。要验证 npm 包的行为，请参照[解释器测试](./__tests__/helper.ts)。想看同一类程序编译成的字节码，可以试试 [JSVM3](https://ximing.github.io/jsvm3/)。
 
 ## Specification
 
